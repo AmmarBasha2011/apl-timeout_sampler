@@ -1,20 +1,20 @@
 {
-  "name": "timeout_sampler",
-  "package": "timeout-sampler",
-  "version": "1.0.0",
-  "title": "مكتبة timeout_sampler — مكتبة timeout_sampler للغة APL للغة APL",
-  "description": "مكتبة timeout_sampler للغة APL. كلمات عربية للغة APL تلف حزمة timeout_sampler.",
-  "entry": "timeout_sampler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "timeout-sampler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "timeout_sampler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-timeout_sampler"
+ "name": "timeout_sampler",
+ "package": "timeout-sampler",
+ "version": "1.0.0",
+ "title": "مكتبة timeout_sampler للغة APL",
+ "description": "مكتبة timeout_sampler للغة APL. كلمات عربية للغة APL تلف حزمة timeout_sampler.",
+ "entry": "timeout_sampler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "timeout-sampler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "timeout_sampler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-timeout_sampler"
 }
