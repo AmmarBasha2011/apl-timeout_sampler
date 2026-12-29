@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة timeout_sampler للغة APL
 
 مكتبة timeout_sampler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `timeout_sampler`.
